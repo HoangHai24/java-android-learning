@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.videoviewer.presentation.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_listingGridFragment"
+            app:destination="@id/listingGridFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_playerFragment"
+            app:destination="@id/playerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/channelFragment"
+        android:name="com.example.videoviewer.presentation.channel.ChannelFragment"
+        android:label="@string/nav_channel"
+        tools:layout="@layout/fragment_channel">
+        <action
+            android:id="@+id/action_channelFragment_to_playerFragment"
+            app:destination="@id/playerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/listingGridFragment"
+        android:name="com.example.videoviewer.presentation.listing.ListingGridFragment"
+        android:label="@string/title_listing"
+        tools:layout="@layout/fragment_listing_grid">
+        <argument
+            android:name="categoryId"
+            app:argType="string" />
+        <argument
+            android:name="categoryTitle"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_listingGridFragment_to_playerFragment"
+            app:destination="@id/playerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/playerFragment"
+        android:name="com.example.videoviewer.presentation.player.PlayerFragment"
+        android:label="@string/title_player"
+        tools:layout="@layout/fragment_player">
+        <argument
+            android:name="streamUrl"
+            app:argType="string" />
+        <argument
+            android:name="title"
+            app:argType="string" />
+    </fragment>
+</navigation>

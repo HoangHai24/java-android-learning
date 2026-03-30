@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Video Viewer</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_channel">Kênh</string>
+    <string name="title_listing">Danh mục</string>
+    <string name="title_player">Phát</string>
+    <string name="error_video">Không phát được luồng. Kiểm tra mạng hoặc URL.</string>
+</resources>
